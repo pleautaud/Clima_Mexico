@@ -802,16 +802,16 @@ while continua == 'si':
         print ' '
         print ' '
         raw_input('Presiona <ENTER> para regresar al menu principal.')
-        continua == 'si'
+        continua = 'si'
     elif opcion == 4:
         break
     elif opcion == 0:
-        continua == 'si'
+        continua = 'si'
     else:
         os.system('CLS')
         print ' '
         raw_input('Intenta de nuevo, presiona <ENTER> para continuar.')
-        continua == 'si'       
+        continua = 'si'
 
 
 
