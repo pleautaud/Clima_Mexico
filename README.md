@@ -6,7 +6,7 @@ A partir de 12 temperaturas medias mensuales (°C), 12 precipitaciones totales m
 
 ## Versión 3.0 (Python 3)
 
-Requiere Python 3.9 o posterior y ninguna biblioteca externa. Funciona en Windows, macOS y Linux.
+Requiere Python 3.10 o posterior y ninguna biblioteca externa. Funciona en Windows, macOS y Linux.
 
 | Archivo | Contenido |
 |---|---|
